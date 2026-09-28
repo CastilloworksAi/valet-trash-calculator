@@ -4,7 +4,7 @@ A Python tool that models profitability scenarios for starting and scaling a val
 
 ## Features
 
-- Interactive prompts — no code editing required
+- Interactive prompts, no code editing required
 - Models 4 growth scenarios from startup to hiring point
 - Calculates labor, fuel, and fixed costs per scenario
 - Shows net take-home pay and effective hourly rate
@@ -16,7 +16,7 @@ A Python tool that models profitability scenarios for starting and scaling a val
 python3 valet_calc.py
 ```
 
-You'll be prompted to enter your local numbers — or just press Enter to use the built-in defaults:
+You'll be prompted to enter your local numbers, or just press Enter to use the built-in defaults:
 
 ```
 ============================================================
@@ -62,4 +62,4 @@ Python 3.6+. No external libraries needed.
 
 ## License
 
-MIT — free to use, modify, and share.
+MIT. Free to use, modify, and share.
